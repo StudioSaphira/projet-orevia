@@ -1,0 +1,13 @@
+{
+  "type": "minecraft:smelting",
+  "category": "misc",
+  "group": "manganese_ingot",
+  "ingredient": {
+    "item": "orevia:manganese"
+  },
+  "result": {
+    "id": "orevia:manganese_ingot"
+  },
+  "experience": 0.7,
+  "cookingtime": 200
+}

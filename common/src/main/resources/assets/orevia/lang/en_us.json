@@ -26,5 +26,15 @@
   "block.orevia.bauxite_wall": "Bauxite Wall",
   "block.orevia.polished_bauxite_slab": "Polished Bauxite Slab",
   "block.orevia.polished_bauxite_stairs": "Polished Bauxite Stairs",
-  "block.orevia.polished_bauxite": "Polished Bauxite"
+  "block.orevia.polished_bauxite": "Polished Bauxite",
+  "item.orevia.chrome": "Raw Chrome",
+  "item.orevia.chrome_ingot": "Chrome Ingot",
+  "block.orevia.chrome_block": "Block of Chrome",
+  "item.orevia.aluminium": "Raw Aluminium",
+  "item.orevia.aluminium_ingot": "Aluminium Ingot",
+  "block.orevia.aluminium_block": "Block of Aluminium",
+  "item.orevia.manganese": "Raw Manganese",
+  "item.orevia.manganese_ingot": "Manganese Ingot",
+  "block.orevia.manganese_block": "Block of Manganese",
+  "item.orevia.aluminite": "Aluminite"
 }

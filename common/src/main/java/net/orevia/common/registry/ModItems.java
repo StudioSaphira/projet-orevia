@@ -1,6 +1,13 @@
 package net.orevia.common.registry;
 
 import net.minecraft.world.item.Item;
+import net.orevia.common.items.AluminiteItem;
+import net.orevia.common.items.ManganeseIngotItem;
+import net.orevia.common.items.ManganeseItem;
+import net.orevia.common.items.AluminiumIngotItem;
+import net.orevia.common.items.AluminiumItem;
+import net.orevia.common.items.ChromeIngotItem;
+import net.orevia.common.items.ChromeItem;
 import net.orevia.common.items.RawMineralItem;
 import net.orevia.common.items.NickelIngotItem;
 import net.saphyra.common.platform.PlatformRegistry;
@@ -38,8 +45,38 @@ public final class ModItems {
     public static PlatformRegistryObject<Item> RAW_CORUNDUM;
     public static PlatformRegistryObject<Item> NICKEL_INGOT;
 
+    public static PlatformRegistryObject<Item> CHROME;
+
+    public static PlatformRegistryObject<Item> CHROME_INGOT;
+
+    public static PlatformRegistryObject<Item> CHROME_BLOCK;
+
+    public static PlatformRegistryObject<Item> ALUMINIUM;
+
+    public static PlatformRegistryObject<Item> ALUMINIUM_INGOT;
+
+    public static PlatformRegistryObject<Item> ALUMINIUM_BLOCK;
+
+    public static PlatformRegistryObject<Item> MANGANESE;
+
+    public static PlatformRegistryObject<Item> MANGANESE_INGOT;
+
+    public static PlatformRegistryObject<Item> MANGANESE_BLOCK;
+
+    public static PlatformRegistryObject<Item> ALUMINITE;
+
     /** Declares content before the loader finalizes its registries. */
     public static void register(PlatformRegistry registry) {
+        ALUMINITE = registry.registerItem("aluminite", AluminiteItem::new);
+        MANGANESE_BLOCK = registry.registerBlockItem("manganese_block", ModBlocks.MANGANESE_BLOCK);
+        MANGANESE_INGOT = registry.registerItem("manganese_ingot", ManganeseIngotItem::new);
+        MANGANESE = registry.registerItem("manganese", ManganeseItem::new);
+        ALUMINIUM_BLOCK = registry.registerBlockItem("aluminium_block", ModBlocks.ALUMINIUM_BLOCK);
+        ALUMINIUM_INGOT = registry.registerItem("aluminium_ingot", AluminiumIngotItem::new);
+        ALUMINIUM = registry.registerItem("aluminium", AluminiumItem::new);
+        CHROME_BLOCK = registry.registerBlockItem("chrome_block", ModBlocks.CHROME_BLOCK);
+        CHROME_INGOT = registry.registerItem("chrome_ingot", ChromeIngotItem::new);
+        CHROME = registry.registerItem("chrome", ChromeItem::new);
         BAUXITE = registry.registerBlockItem("bauxite", ModBlocks.BAUXITE);
         POLISHEDBAUXITE = registry.registerBlockItem("polished_bauxite", ModBlocks.POLISHEDBAUXITE);
         BAUXITE_STAIRS = registry.registerBlockItem("bauxite_stairs", ModBlocks.BAUXITE_STAIRS);

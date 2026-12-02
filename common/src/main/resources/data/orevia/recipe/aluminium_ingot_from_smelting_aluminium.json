@@ -1,0 +1,13 @@
+{
+  "type": "minecraft:smelting",
+  "category": "misc",
+  "group": "aluminium_ingot",
+  "ingredient": {
+    "item": "orevia:aluminium"
+  },
+  "result": {
+    "id": "orevia:aluminium_ingot"
+  },
+  "experience": 0.7,
+  "cookingtime": 200
+}

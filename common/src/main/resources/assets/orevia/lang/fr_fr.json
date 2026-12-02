@@ -26,5 +26,15 @@
   "block.orevia.bauxite_wall": "Muret en bauxite",
   "block.orevia.polished_bauxite_slab": "Dalle en bauxite polie",
   "block.orevia.polished_bauxite_stairs": "Escalier en bauxite polie",
-  "block.orevia.polished_bauxite": "Bauxite polie"
+  "block.orevia.polished_bauxite": "Bauxite polie",
+  "item.orevia.chrome": "Chrome brut",
+  "item.orevia.chrome_ingot": "Lingot de chrome",
+  "block.orevia.chrome_block": "Bloc de chrome",
+  "item.orevia.aluminium": "Aluminium brut",
+  "item.orevia.aluminium_ingot": "Lingot d’aluminium",
+  "block.orevia.aluminium_block": "Bloc d’aluminium",
+  "item.orevia.manganese": "Manganèse brut",
+  "item.orevia.manganese_ingot": "Lingot de manganèse",
+  "block.orevia.manganese_block": "Bloc de manganèse",
+  "item.orevia.aluminite": "Aluminite"
 }

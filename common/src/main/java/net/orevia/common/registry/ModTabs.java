@@ -41,6 +41,10 @@ public final class ModTabs {
 											tabData.accept(ModItems.POLISHEDBAUXITE.get());
 											tabData.accept(ModItems.POLISHED_BAUXITE_STAIRS.get());
                                             tabData.accept(ModItems.POLISHED_BAUXITE_SLAB.get());
+                                            tabData.accept(ModItems.ALUMINITE.get());
+                                            tabData.accept(ModItems.ALUMINIUM.get());
+                                            tabData.accept(ModItems.ALUMINIUM_INGOT.get());
+                                            tabData.accept(ModItems.ALUMINIUM_BLOCK.get());
 											tabData.accept(ModItems.NICKEL_ORE.get());
 											tabData.accept(ModItems.DEEPSLATE_NICKEL_ORE.get());
                                             tabData.accept(ModItems.RAW_NICKEL_BLOCK.get());
@@ -51,10 +55,16 @@ public final class ModTabs {
 											tabData.accept(ModItems.DEEPSLATE_CHROMITE_ORE.get());
 											tabData.accept(ModItems.RAW_CHROMITE_BLOCK.get());
                                             tabData.accept(ModItems.RAW_CHROMITE.get());
+                                            tabData.accept(ModItems.CHROME.get());
+                                            tabData.accept(ModItems.CHROME_INGOT.get());
+                                            tabData.accept(ModItems.CHROME_BLOCK.get());
 											tabData.accept(ModItems.PYROLUSITE_ORE.get());
 											tabData.accept(ModItems.DEEPSLATE_PYROLUSITE_ORE.get());
 											tabData.accept(ModItems.RAW_PYROLUSITE_BLOCK.get());
                                             tabData.accept(ModItems.RAW_PYROLUSITE.get());
+                                            tabData.accept(ModItems.MANGANESE.get());
+                                            tabData.accept(ModItems.MANGANESE_INGOT.get());
+                                            tabData.accept(ModItems.MANGANESE_BLOCK.get());
 											tabData.accept(ModItems.CORUNDUM_ORE.get());
 											tabData.accept(ModItems.DEEPSLATE_CORUNDUM_ORE.get());
 											tabData.accept(ModItems.RAW_CORUNDUM.get());

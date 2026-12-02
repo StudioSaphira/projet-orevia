@@ -1,0 +1,13 @@
+{
+  "type": "minecraft:smelting",
+  "category": "misc",
+  "group": "chrome_ingot",
+  "ingredient": {
+    "item": "orevia:chrome"
+  },
+  "result": {
+    "id": "orevia:chrome_ingot"
+  },
+  "experience": 0.7,
+  "cookingtime": 200
+}

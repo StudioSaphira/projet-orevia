@@ -19,6 +19,9 @@
     "orevia:bauxite_wall",
     "orevia:polished_bauxite_slab",
     "orevia:polished_bauxite_stairs",
-    "orevia:polished_bauxite"
+    "orevia:polished_bauxite",
+    "orevia:chrome_block",
+    "orevia:aluminium_block",
+    "orevia:manganese_block"
   ]
 }
