@@ -15,7 +15,7 @@ description="A lightweight Minecraft mod introducing new ores, raw materials, an
 [[dependencies.orevia]]
     modId="neoforge"
     type="required"
-    versionRange="[21.1.263,)"
+    versionRange="[21.1.268,)"
     ordering="AFTER"
     side="BOTH"
 

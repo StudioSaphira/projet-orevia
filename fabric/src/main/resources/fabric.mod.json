@@ -19,9 +19,9 @@
     ]
   },
   "depends": {
-    "fabricloader": ">=0.19.5",
+    "fabricloader": ">=0.20.1",
     "minecraft": "~1.21.1",
-    "fabric-api": ">=0.116.17+1.21.1",
+    "fabric-api": ">=0.116.18+1.21.1",
     "saphyra": ">=0.3"
   }
 }
