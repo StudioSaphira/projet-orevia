@@ -42,6 +42,7 @@ public final class ModTabs {
 											tabData.accept(ModItems.POLISHED_BAUXITE_STAIRS.get());
                                             tabData.accept(ModItems.POLISHED_BAUXITE_SLAB.get());
                                             tabData.accept(ModItems.ALUMINITE.get());
+                                            tabData.accept(ModItems.CARBON_POWDER.get());
                                             tabData.accept(ModItems.ALUMINIUM.get());
                                             tabData.accept(ModItems.ALUMINIUM_INGOT.get());
                                             tabData.accept(ModItems.ALUMINIUM_BLOCK.get());

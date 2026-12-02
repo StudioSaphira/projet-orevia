@@ -1,6 +1,7 @@
 package net.orevia.common.registry;
 
 import net.minecraft.world.item.Item;
+import net.orevia.common.items.CarbonPowderItem;
 import net.orevia.common.items.AluminiteItem;
 import net.orevia.common.items.ManganeseIngotItem;
 import net.orevia.common.items.ManganeseItem;
@@ -64,9 +65,11 @@ public final class ModItems {
     public static PlatformRegistryObject<Item> MANGANESE_BLOCK;
 
     public static PlatformRegistryObject<Item> ALUMINITE;
+    public static PlatformRegistryObject<Item> CARBON_POWDER;
 
     /** Declares content before the loader finalizes its registries. */
     public static void register(PlatformRegistry registry) {
+        CARBON_POWDER = registry.registerItem("carbon_powder", CarbonPowderItem::new);
         ALUMINITE = registry.registerItem("aluminite", AluminiteItem::new);
         MANGANESE_BLOCK = registry.registerBlockItem("manganese_block", ModBlocks.MANGANESE_BLOCK);
         MANGANESE_INGOT = registry.registerItem("manganese_ingot", ManganeseIngotItem::new);
