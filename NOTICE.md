@@ -1,6 +1,6 @@
 # NOTICE
 
-## SCP: Genesis
+## Orevia
 
 Copyright © 2026 Studio Saphira
 
@@ -12,16 +12,16 @@ Please refer to `LICENSE.md` for the complete legal texts.
 
 # License Summary
 
-| Project Part | License |
-|--------------|---------|
-| General project source code | MIT License |
+| Project Part                                 | License             |
+|----------------------------------------------|---------------------|
+| General project source code                  | MIT License         |
 | Studio Saphira assets, branding and identity | All Rights Reserved |
 
 ---
 
 # MIT Licensed Code
 
-Unless otherwise specified, the remaining source code of SCP: Genesis is released under the MIT License.
+Unless otherwise specified, the entirety of the source code of Orevia is released under the MIT License.
 
 ---
 

@@ -1,4 +1,4 @@
-# SCP: Genesis
+# Orevia
 
 A Minecraft Mod made by Studio Saphira™.
 
@@ -8,10 +8,18 @@ A Minecraft Mod made by Studio Saphira™.
 
 - Ores
 
-## Installation
+## Installation - NeoForge
 
-1. Install NeoForge
-2. Put the mod in the mods folder.
+1. Install NeoForge 21.1.268 for Minecraft 1.21.1
+2. Install Saphyra and put it in the mods folder.
+3. Install Orevia and put it in the mods folder.
+
+## Installation - Fabric
+
+1. Install Fabric 0.20.1 for Minecraft 1.21.1
+2. Install Fabric API 0.116.19+1.21.1 and put it in the mods folder
+3. Install Saphyra and put it in the mods folder.
+4. Install Orevia and put it in the mods folder.
 
 ------------------------------------------------------------------
 
