@@ -34,3 +34,7 @@ Thumbs.db
 
 # Others
 local-maven.md
+
+# GitHub helpers
+.graphifyignore
+graphify-out/
